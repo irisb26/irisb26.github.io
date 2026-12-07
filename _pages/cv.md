@@ -6,9 +6,11 @@ author_profile: true
 redirect_from:
   - /resume
 ---
+[Download my CV (PDF)](/files/CV.pdf)
 
-{% include base_path %}
+<iframe src="/files/CV.pdf" width="100%" height="800px"></iframe>
 
+{% comment %}
 Education
 ======
 * Ph.D in Version Control Theory, GitHub University, 2018 (expected)
@@ -62,3 +64,4 @@ Teaching
 Service and leadership
 ======
 * Currently signed in to 43 different slack teams
+{% endcomment %}
