@@ -17,4 +17,3 @@ Ran LAMMPS MD simulations
 
 Philosophical chatbot, presented at Claude Builders hackathon (Winter 2026) and building on our project at the McGill AI Society (MAIS) hackathon (Fall 2025) with Gregoire Trinh Ngo
 
-## 
