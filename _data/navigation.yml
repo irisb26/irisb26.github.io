@@ -7,13 +7,20 @@
 # NOTE that only one of the CV options should be selected, the first is for the
 #      Markdown formatted page while the second is generated using JSON.
 
-main:    
-  - title: "Portfolio"
-    url: /portfolio/
-        
-  - title: "Interests"
-    url: /year-archive/
+main:   
+  - title: "Research"
+    url: /research/
+
+  - title: "Projects"
+    url: /project/
     
+  - title: "Teaching"
+    url: /teaching/
+    
+  - title: "Courses"
+    url: /courses/
+  - title: "Bookshelf"
+    url: /bookshelf/
   - title: "CV"
     #url: /cv/
     url: /files/CV.pdf
