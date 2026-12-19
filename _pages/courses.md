@@ -1,7 +1,7 @@
 ---
 layout: single
-title: "Projects"
-permalink: /projects/
+title: "Courses"
+permalink: /courses/
 author_profile: true
 ---
 
